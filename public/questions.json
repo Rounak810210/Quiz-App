@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "Which planet is known as the Red Planet?",
+    "correctAnswer": "Mars",
+    "incorrectAnswers": ["Earth","Venus","Jupiter"],
+    "difficulty": "easy",
+    "category": "Science"
+  },
+  {
+    "id": 2,
+    "question": "What is the capital of France?",
+    "correctAnswer": "Paris",
+    "incorrectAnswers": ["Madrid","Rome","Berlin"],
+    "difficulty": "easy",
+    "category": "Geography"
+  },
+  {
+    "id": 3,
+    "question": "Who wrote '1984'?",
+    "correctAnswer": "George Orwell",
+    "incorrectAnswers": ["Aldous Huxley","J.K. Rowling","Ernest Hemingway"],
+    "difficulty": "medium",
+    "category": "Literature"
+  },
+  {
+    "id": 4,
+    "question": "The largest ocean on Earth is the ___ Ocean.",
+    "correctAnswer": "Pacific",
+    "incorrectAnswers": ["Atlantic","Indian","Arctic"],
+    "difficulty": "easy",
+    "category": "Geography"
+  },
+  {
+    "id": 5,
+    "question": "HTTP status code 404 means ___",
+    "correctAnswer": "Not Found",
+    "incorrectAnswers": ["OK","Unauthorized","Bad Request"],
+    "difficulty": "easy",
+    "category": "Technology"
+  }
+]
